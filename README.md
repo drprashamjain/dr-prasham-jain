@@ -29,6 +29,7 @@ statistical inference & profile-likelihood fits · distributed/HPC computing (Sl
 reproducible data pipelines
 *Growing:* SQL · Docker · AWS · LLMs/Transformers
 
+<!--
 ---
 
 ### 🚀 Featured projects
@@ -39,6 +40,7 @@ reproducible data pipelines
 - **[project-name]** — end-to-end ML pipeline: data → features → training → evaluation, containerized
 
 ---
+-->
 
 ### 🏆 Highlights
 - Co-recipient, **2025 Breakthrough Prize in Fundamental Physics** (ATLAS Collaboration)
