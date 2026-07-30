@@ -29,18 +29,15 @@ statistical inference & profile-likelihood fits · distributed/HPC computing (Sl
 reproducible data pipelines
 *Growing:* SQL · Docker · AWS · LLMs/Transformers
 
-<!--
 ---
 
 ### 🚀 Featured projects
-> Replace these with 2–3 real repos — a small, clean, well-documented project beats a big messy one.
 
-- **[project-name]** — one-line problem → approach → result *(e.g. "Rare-event classifier on imbalanced tabular data; PR-AUC 0.xx, PyTorch + Optuna")*
-- **[project-name]** — CNN image/pattern-recognition demo (reproduces my published method on open data)
-- **[project-name]** — end-to-end ML pipeline: data → features → training → evaluation, containerized
+- **[ml-pipeline-template](https://github.com/drprashamjain/ml-pipeline-template)** — end-to-end, config-driven ML pipeline: Docker, GitHub Actions CI, pytest. Reaches ROC-AUC ~0.99 on the bundled dataset.
+- **[rare-event-detection](https://github.com/drprashamjain/rare-event-detection)** — deep learning for extreme class imbalance (~0.1% positives): focal loss, PR-AUC / precision@k, Optuna tuning.
+- **[cnn-pattern-recognition](https://github.com/drprashamjain/cnn-pattern-recognition)** — CNN image/pattern classifier with honest evaluation (confusion matrix, per-class report).
 
 ---
--->
 
 ### 🏆 Highlights
 - Co-recipient, **2025 Breakthrough Prize in Fundamental Physics** (ATLAS Collaboration)
